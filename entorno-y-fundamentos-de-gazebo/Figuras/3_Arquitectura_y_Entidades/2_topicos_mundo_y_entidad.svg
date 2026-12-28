@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="900" viewBox="0 0 1680 900" role="img" aria-labelledby="title desc">
+  <title id="title">Tópicos Gazebo organizados por ámbito</title>
+  <desc id="desc">Salida observada de gz topic -l durante la ejecución del mundo sensors. Se resaltan tópicos del mundo, uno con ruta de entidad y sensor, tópicos de sensor con nombres cortos y nombres globales.</desc>
+  <defs>
+    <style>
+      .title { font: 700 31px sans-serif; fill: #152b42; }
+      .sub { font: 400 16px sans-serif; fill: #50677b; }
+      .term { font: 700 18px monospace; fill: #eef4fb; }
+      .row { font: 400 16px monospace; fill: #e7edf5; }
+      .world { font: 600 16px monospace; fill: #80e0d1; }
+      .entity { font: 600 15px monospace; fill: #ffc078; }
+      .paneltitle { font: 700 18px sans-serif; fill: #17324d; }
+      .body { font: 400 15px sans-serif; fill: #334e65; }
+      .small { font: 400 13px sans-serif; fill: #486176; }
+      .mono { font: 600 13px monospace; fill: #233e55; }
+      .footer { font: 400 14px sans-serif; fill: #536b80; }
+    </style>
+    <marker id="bullet-world" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8">
+      <circle cx="5" cy="5" r="4" fill="#087e8b"/>
+    </marker>
+    <marker id="bullet-entity" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8">
+      <circle cx="5" cy="5" r="4" fill="#c5651a"/>
+    </marker>
+  </defs>
+  <rect width="1680" height="900" rx="24" fill="#f5f8fb"/>
+  <text x="56" y="60" class="title">Leer el contexto en los nombres de tópicos</text>
+  <text x="56" y="91" class="sub">Salida de `gz topic -l` · Gazebo Sim 8.15.0 · mundo de sensores `sensors`</text>
+
+  <rect x="48" y="125" width="1030" height="718" rx="18" fill="#111c2a" stroke="#344b61" stroke-width="2"/>
+  <rect x="48" y="125" width="1030" height="56" rx="18" fill="#22364c"/>
+  <path d="M48 163 H1078 V181 H48 Z" fill="#22364c"/>
+  <circle cx="78" cy="153" r="7" fill="#e16b63"/>
+  <circle cx="101" cy="153" r="7" fill="#e2b451"/>
+  <circle cx="124" cy="153" r="7" fill="#67bd83"/>
+  <text x="158" y="159" class="term">$ gz topic -l</text>
+
+  <rect x="68" y="190" width="990" height="28" rx="5" fill="#182a3a"/>
+  <text x="84" y="210" class="row">/air_pressure</text>
+  <rect x="68" y="218" width="990" height="28" rx="5" fill="#182a3a"/>
+  <text x="84" y="238" class="row">/air_speed</text>
+  <rect x="68" y="246" width="990" height="28" rx="5" fill="#182a3a"/>
+  <text x="84" y="266" class="row">/altimeter</text>
+  <rect x="68" y="274" width="990" height="28" rx="5" fill="#182a3a"/>
+  <text x="84" y="294" class="row">/clock</text>
+  <rect x="68" y="302" width="990" height="28" rx="5" fill="#182a3a"/>
+  <text x="84" y="322" class="row">/gazebo/resource_paths</text>
+  <rect x="68" y="330" width="990" height="28" rx="5" fill="#182a3a"/>
+  <text x="84" y="350" class="row">/imu</text>
+  <rect x="68" y="358" width="990" height="28" rx="5" fill="#182a3a"/>
+  <text x="84" y="378" class="row">/magnetometer</text>
+  <rect x="68" y="386" width="990" height="28" rx="5" fill="#182a3a"/>
+  <text x="84" y="406" class="row">/stats</text>
+
+  <rect x="68" y="414" width="990" height="28" rx="5" fill="#12353d"/>
+  <text x="84" y="434" class="world">/world/sensors/clock</text>
+  <rect x="68" y="442" width="990" height="28" rx="5" fill="#12353d"/>
+  <text x="84" y="462" class="world">/world/sensors/dynamic_pose/info</text>
+  <rect x="68" y="470" width="990" height="28" rx="5" fill="#4a321d"/>
+  <text x="84" y="490" class="entity">/world/sensors/model/force_torque_demo/joint/joint_01/sensor/force_torque/forcetorque</text>
+  <rect x="68" y="498" width="990" height="28" rx="5" fill="#12353d"/>
+  <text x="84" y="518" class="world">/world/sensors/pose/info</text>
+  <rect x="68" y="526" width="990" height="28" rx="5" fill="#12353d"/>
+  <text x="84" y="546" class="world">/world/sensors/scene/deletion</text>
+  <rect x="68" y="554" width="990" height="28" rx="5" fill="#12353d"/>
+  <text x="84" y="574" class="world">/world/sensors/scene/info</text>
+  <rect x="68" y="582" width="990" height="28" rx="5" fill="#12353d"/>
+  <text x="84" y="602" class="world">/world/sensors/state</text>
+  <rect x="68" y="610" width="990" height="28" rx="5" fill="#12353d"/>
+  <text x="84" y="630" class="world">/world/sensors/stats</text>
+  <rect x="68" y="638" width="990" height="28" rx="5" fill="#12353d"/>
+  <text x="84" y="658" class="world">/world/sensors/light_config</text>
+  <rect x="68" y="666" width="990" height="28" rx="5" fill="#12353d"/>
+  <text x="84" y="686" class="world">/world/sensors/material_color</text>
+
+  <rect x="1110" y="125" width="520" height="195" rx="18" fill="#e4f3f1" stroke="#8dc8c2" stroke-width="2"/>
+  <circle cx="1142" cy="162" r="8" fill="#087e8b"/>
+  <text x="1162" y="168" class="paneltitle">Ámbito del mundo</text>
+  <text x="1140" y="202" class="body">`/world/sensors/...` identifica el mundo</text>
+  <text x="1140" y="228" class="body">y después una función global de su escena.</text>
+  <text x="1140" y="270" class="mono">state · pose/info · scene/info · stats</text>
+  <text x="1140" y="296" class="small">Algunos nombres también aparecen como servicios.</text>
+
+  <rect x="1110" y="340" width="520" height="207" rx="18" fill="#fff0dd" stroke="#e3ae72" stroke-width="2"/>
+  <circle cx="1142" cy="377" r="8" fill="#c5651a"/>
+  <text x="1162" y="383" class="paneltitle">Ámbito de entidad</text>
+  <text x="1140" y="416" class="body">Dentro del mundo aparece un modelo,</text>
+  <text x="1140" y="442" class="body">su joint y el sensor asociado.</text>
+  <text x="1140" y="480" class="mono">model/force_torque_demo/</text>
+  <text x="1140" y="501" class="mono">joint/joint_01/sensor/force_torque/</text>
+  <text x="1140" y="522" class="mono">forcetorque</text>
+
+  <rect x="1110" y="567" width="520" height="276" rx="18" fill="#ffffff" stroke="#c6d3df" stroke-width="2"/>
+  <text x="1140" y="605" class="paneltitle">Nombres cortos y tópicos globales</text>
+  <text x="1140" y="640" class="body">Los sensores también publican con nombres</text>
+  <text x="1140" y="666" class="body">explícitos como `/imu` o `/altimeter`.</text>
+  <text x="1140" y="692" class="body">Su prefijo no señala la entidad propietaria.</text>
+  <text x="1140" y="735" class="mono">/clock · /stats · /gazebo/resource_paths</text>
+  <text x="1140" y="775" class="body">La lista varía según mundo y sistemas.</text>
+  <text x="1140" y="801" class="body">Los servicios se consultan por separado.</text>
+
+  <text x="60" y="875" class="footer">El nombre orienta sobre el ámbito; tópicos y servicios pueden compartir una ruta, y la lista no revela por sí sola el tipo ni el contenido completo.</text>
+</svg>
