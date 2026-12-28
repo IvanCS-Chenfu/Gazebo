@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">Física, renderizado y sensores en Gazebo Sim</title>
+  <desc id="desc">El estado de las entidades cambia durante la simulación física. Ese estado alimenta la escena que se renderiza para la interfaz y, cuando se configura, los sensores. Una cámara simulada usa renderizado; sensores como IMU y contacto derivan medidas físicas. Los sensores publican mensajes por Gazebo Transport.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth"><path d="M1,1 L11,6 L1,11 Z" fill="#53657a"/></marker>
+    <marker id="arrowBlue" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth"><path d="M1,1 L11,6 L1,11 Z" fill="#2675b8"/></marker>
+    <style>
+      text { font-family: Inter, 'Segoe UI', sans-serif; fill: #172b3a; }
+      .title { font-size: 32px; font-weight: 700; }
+      .subtitle { font-size: 17px; fill: #53657a; }
+      .head { font-size: 21px; font-weight: 700; }
+      .body { font-size: 17px; }
+      .small { font-size: 15px; fill: #42566b; }
+      .card { stroke-width: 2; rx: 18; }
+      .flow { fill: none; stroke: #53657a; stroke-width: 3; marker-end: url(#arrow); }
+      .data { fill: none; stroke: #2675b8; stroke-width: 3; marker-end: url(#arrowBlue); }
+    </style>
+  </defs>
+  <rect width="1440" height="900" fill="#f5f8fb"/>
+  <text x="64" y="64" class="title">Tres responsabilidades, tres resultados</text>
+  <text x="64" y="96" class="subtitle">El estado simulado puede alimentar tanto la vista como las mediciones de sensores configurados.</text>
+
+  <rect x="65" y="145" width="330" height="190" class="card" fill="#e9f2fb" stroke="#5d91bd"/>
+  <text x="92" y="184" class="head">1 · Física</text>
+  <text x="92" y="220" class="body">Actualiza el estado de la simulación:</text>
+  <text x="92" y="251" class="body">movimiento, fuerzas y contactos.</text>
+  <rect x="92" y="276" width="274" height="38" rx="9" fill="#fff" stroke="#b6cadd"/>
+  <text x="108" y="301" class="small">pose · velocidad · contacto</text>
+
+  <path d="M395 240 H480" class="flow"/>
+  <rect x="490" y="145" width="330" height="190" class="card" fill="#edf4ed" stroke="#7da27c"/>
+  <text x="517" y="184" class="head">2 · Escena y renderizado</text>
+  <text x="517" y="220" class="body">Representa geometría, materiales,</text>
+  <text x="517" y="251" class="body">luces y poses en una imagen 3D.</text>
+  <rect x="517" y="276" width="274" height="38" rx="9" fill="#fff" stroke="#bfd0bc"/>
+  <text x="533" y="301" class="small">salida: vista de la interfaz</text>
+
+  <path d="M820 240 H905" class="flow"/>
+  <rect x="915" y="145" width="440" height="190" class="card" fill="#fff4df" stroke="#d5a74e"/>
+  <text x="942" y="184" class="head">Lo que ve la persona</text>
+  <text x="942" y="220" class="body">La GUI muestra una representación</text>
+  <text x="942" y="251" class="body">visual de la escena sincronizada.</text>
+  <text x="942" y="301" class="small">Ver un objeto no confirma que haya sensor.</text>
+
+  <path d="M230 335 V418 H370" class="flow"/>
+  <path d="M655 335 V418 H540" class="flow"/>
+  <rect x="370" y="390" width="540" height="100" class="card" fill="#f0ebf8" stroke="#9b82bd"/>
+  <text x="397" y="430" class="head">3 · Sistema de sensores (si está configurado)</text>
+  <text x="397" y="463" class="body">Toma datos del estado físico y, para sensores visuales, de la escena renderizada.</text>
+
+  <path d="M520 490 V544 H330 V585" class="data"/>
+  <path d="M760 490 V544 H1050 V585" class="data"/>
+  <rect x="90" y="585" width="480" height="175" class="card" fill="#e7f3f5" stroke="#5e9ba3"/>
+  <text x="118" y="626" class="head">Medidas físicas</text>
+  <text x="118" y="662" class="body">IMU: aceleración y velocidad angular.</text>
+  <text x="118" y="694" class="body">Contacto: información de colisión.</text>
+  <text x="118" y="730" class="small">No necesitan producir una imagen.</text>
+
+  <rect x="810" y="585" width="480" height="175" class="card" fill="#e7f3f5" stroke="#5e9ba3"/>
+  <text x="838" y="626" class="head">Medidas basadas en renderizado</text>
+  <text x="838" y="662" class="body">Cámara: imagen calculada desde su vista.</text>
+  <text x="838" y="694" class="body">LiDAR GPU: distancias a partir de la escena.</text>
+  <text x="838" y="730" class="small">Requieren la capacidad de renderizado correspondiente.</text>
+
+  <path d="M330 760 V800 H590" class="data"/>
+  <path d="M1050 760 V800 H850" class="data"/>
+  <rect x="590" y="780" width="260" height="70" rx="14" fill="#dcecff" stroke="#2675b8" stroke-width="2"/>
+  <text x="625" y="809" class="head">Gazebo Transport</text>
+  <text x="605" y="835" class="small">mensaje publicado → consumidor</text>
+  <text x="64" y="878" class="small">Esquema conceptual para Gazebo Sim: la disponibilidad depende de los sistemas y sensores cargados en el mundo.</text>
+</svg>
