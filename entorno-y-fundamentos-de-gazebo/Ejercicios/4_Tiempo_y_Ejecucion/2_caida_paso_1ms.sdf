@@ -1,0 +1,46 @@
+<?xml version="1.0"?>
+<sdf version="1.8">
+  <world name="caida">
+    <gravity>0 0 -9.8</gravity>
+    <physics name="paso_comparable" type="ignored">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1000</real_time_factor>
+    </physics>
+
+    <model name="suelo">
+      <static>true</static>
+      <link name="base">
+        <collision name="colision">
+          <geometry><plane><normal>0 0 1</normal><size>20 20</size></plane></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><plane><normal>0 0 1</normal><size>20 20</size></plane></geometry>
+          <material><diffuse>0.65 0.68 0.72 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="caja">
+      <pose>0 0 1.5 0 0 0</pose>
+      <link name="base">
+        <inertial>
+          <mass>1</mass>
+          <inertia>
+            <ixx>0.0416667</ixx><iyy>0.0416667</iyy><izz>0.0416667</izz>
+            <ixy>0</ixy><ixz>0</ixz><iyz>0</iyz>
+          </inertia>
+        </inertial>
+        <collision name="colision">
+          <geometry><box><size>0.5 0.5 0.5</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.5 0.5 0.5</size></box></geometry>
+          <material><diffuse>0.16 0.43 0.78 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics"/>
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+  </world>
+</sdf>
