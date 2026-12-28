@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="820" viewBox="0 0 1320 820" role="img" aria-labelledby="title desc">
+  <title id="title">Tiempo simulado y tiempo de pared</title>
+  <desc id="desc">Gráfica conceptual con tiempo de pared en el eje horizontal y tiempo simulado en el eje vertical. Primero la simulación avanza con factor de tiempo real 0,5, luego se pausa mientras el tiempo de pared sigue y el tiempo simulado permanece constante, y finalmente avanza con factor 1,5.</desc>
+  <defs>
+    <marker id="axisArrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 Z" fill="#526579"/></marker>
+    <style>
+      text { font-family: Inter, 'Segoe UI', sans-serif; fill: #192d3d; }
+      .title { font-size: 32px; font-weight: 700; }
+      .sub { font-size: 17px; fill: #506477; }
+      .label { font-size: 19px; font-weight: 650; }
+      .note { font-size: 16px; fill: #40566b; }
+      .tick { font-size: 15px; fill: #53677a; }
+    </style>
+  </defs>
+  <rect width="1320" height="820" fill="#f7f9fc"/>
+  <text x="64" y="60" class="title">El reloj simulado no avanza necesariamente al ritmo del reloj de pared</text>
+  <text x="64" y="92" class="sub">Esquema conceptual: pendiente = Δtiempo simulado / Δtiempo de pared (RTF).</text>
+
+  <rect x="500" y="165" width="165" height="500" fill="#fff1dc" opacity="0.9"/>
+  <text x="545" y="195" class="label" fill="#80561d">Pausa</text>
+  <g stroke="#d7e0e9" stroke-width="1">
+    <path d="M170 665 H1160 M170 565 H1160 M170 465 H1160 M170 365 H1160 M170 265 H1160 M170 165 H1160"/>
+    <path d="M170 165 V665 M335 165 V665 M500 165 V665 M665 165 V665 M830 165 V665 M995 165 V665 M1160 165 V665"/>
+  </g>
+  <path d="M170 665 H1180" fill="none" stroke="#526579" stroke-width="3" marker-end="url(#axisArrow)"/>
+  <path d="M170 665 V145" fill="none" stroke="#526579" stroke-width="3" marker-end="url(#axisArrow)"/>
+  <text x="505" y="725" class="label">Tiempo de pared (s)</text>
+  <text x="74" y="425" class="label" transform="rotate(-90 74 425)">Tiempo simulado (s)</text>
+  <g class="tick" text-anchor="middle">
+    <text x="170" y="692">0</text><text x="335" y="692">2</text><text x="500" y="692">4</text><text x="665" y="692">6</text><text x="830" y="692">8</text><text x="995" y="692">10</text><text x="1160" y="692">12</text>
+  </g>
+  <g class="tick" text-anchor="end">
+    <text x="152" y="670">0</text><text x="152" y="570">2</text><text x="152" y="470">4</text><text x="152" y="370">6</text><text x="152" y="270">8</text><text x="152" y="170">10</text>
+  </g>
+
+  <path d="M170 665 L500 565" fill="none" stroke="#2675b8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M500 565 H665" fill="none" stroke="#d28a22" stroke-width="6" stroke-linecap="round" stroke-dasharray="12 8"/>
+  <path d="M665 565 L995 265" fill="none" stroke="#27846b" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="500" cy="565" r="8" fill="#2675b8"/><circle cx="665" cy="565" r="8" fill="#27846b"/>
+
+  <rect x="263" y="450" width="190" height="70" rx="12" fill="#e6f1fb" stroke="#8ab1d1"/>
+  <text x="286" y="479" class="label">RTF = 0,5</text>
+  <text x="286" y="503" class="note">avanza más despacio</text>
+  <rect x="848" y="340" width="200" height="70" rx="12" fill="#e5f3ed" stroke="#87b5a2"/>
+  <text x="873" y="369" class="label">RTF = 1,5</text>
+  <text x="873" y="393" class="note">avanza más rápido</text>
+  <path d="M583 530 V585" stroke="#ad741d" stroke-width="2"/>
+  <text x="520" y="615" class="note">El tiempo simulado queda constante.</text>
+
+  <rect x="170" y="755" width="990" height="42" rx="10" fill="#eaf0f6"/>
+  <text x="190" y="782" class="note">Los valores son ilustrativos, no una captura ni una medición de Gazebo. Durante la pausa el tiempo de pared continúa.</text>
+</svg>
