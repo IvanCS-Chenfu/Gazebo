@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="760" viewBox="0 0 1180 760" role="img" aria-labelledby="title desc">
+  <title id="title">Rutas de recursos y plugins en Gazebo Sim</title>
+  <desc id="desc">Diagrama comparativo: los modelos y sus recursos se encuentran por GZ_SIM_RESOURCE_PATH, mientras las bibliotecas de sistemas se localizan mediante GZ_SIM_SYSTEM_PLUGIN_PATH. Al final se muestran los valores locales, ambas variables sin definir.</desc>
+  <rect width="1180" height="760" rx="24" fill="#eef3f8"/>
+  <text x="52" y="58" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="700" fill="#16263a">Dos rutas con responsabilidades distintas</text>
+  <text x="54" y="88" font-family="Inter,Arial,sans-serif" font-size="16" fill="#40536a">Los URI de recursos y los nombres de bibliotecas siguen búsquedas distintas.</text>
+
+  <rect x="48" y="120" width="530" height="430" rx="20" fill="#fff" stroke="#cbd5e1"/>
+  <rect x="48" y="120" width="530" height="58" rx="20" fill="#dbeafe"/>
+  <path d="M48 158h530v20H48z" fill="#dbeafe"/>
+  <text x="76" y="157" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700" fill="#153e75">Modelos y recursos</text>
+  <rect x="78" y="200" width="470" height="64" rx="12" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="98" y="226" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="16" fill="#1e293b">world.sdf</text>
+  <text x="98" y="248" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" fill="#475569">&lt;uri&gt;model://mi_modelo&lt;/uri&gt;</text>
+  <path d="M313 265v25" stroke="#2563eb" stroke-width="3" marker-end="url(#arrowBlue)"/>
+  <rect x="78" y="294" width="470" height="70" rx="12" fill="#eff6ff" stroke="#60a5fa"/>
+  <text x="98" y="323" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700" fill="#1e3a8a">GZ_SIM_RESOURCE_PATH</text>
+  <text x="98" y="347" font-family="Inter,Arial,sans-serif" font-size="14" fill="#334155">incluye la carpeta que contiene mi_modelo/</text>
+  <path d="M313 365v24" stroke="#2563eb" stroke-width="3" marker-end="url(#arrowBlue)"/>
+  <rect x="78" y="392" width="470" height="116" rx="12" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="98" y="420" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="15" fill="#14532d">mi_modelo/model.sdf</text>
+  <text x="98" y="449" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" fill="#166534">meshes/base.dae</text>
+  <text x="98" y="476" font-family="Inter,Arial,sans-serif" font-size="14" fill="#334155">El SDF del modelo referencia sus archivos asociados.</text>
+
+  <rect x="602" y="120" width="530" height="430" rx="20" fill="#fff" stroke="#cbd5e1"/>
+  <rect x="602" y="120" width="530" height="58" rx="20" fill="#ede9fe"/>
+  <path d="M602 158h530v20H602z" fill="#ede9fe"/>
+  <text x="630" y="157" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700" fill="#4c1d95">Bibliotecas de sistemas</text>
+  <rect x="632" y="200" width="470" height="64" rx="12" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="652" y="226" font-family="Inter,Arial,sans-serif" font-size="16" fill="#1e293b">Referencia de plugin en SDF</text>
+  <text x="652" y="248" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" fill="#475569">filename="libmi_sistema.so"</text>
+  <path d="M867 265v25" stroke="#7c3aed" stroke-width="3" marker-end="url(#arrowPurple)"/>
+  <rect x="632" y="294" width="470" height="70" rx="12" fill="#f5f3ff" stroke="#a78bfa"/>
+  <text x="652" y="323" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700" fill="#5b21b6">GZ_SIM_SYSTEM_PLUGIN_PATH</text>
+  <text x="652" y="347" font-family="Inter,Arial,sans-serif" font-size="14" fill="#334155">incluye directorios con bibliotecas de sistemas</text>
+  <path d="M867 365v24" stroke="#7c3aed" stroke-width="3" marker-end="url(#arrowPurple)"/>
+  <rect x="632" y="392" width="470" height="116" rx="12" fill="#fff7ed" stroke="#fdba74"/>
+  <text x="652" y="428" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="15" fill="#9a3412">libmi_sistema.so</text>
+  <text x="652" y="462" font-family="Inter,Arial,sans-serif" font-size="14" fill="#334155">Biblioteca compartida que Gazebo carga al ejecutar.</text>
+
+  <rect x="48" y="576" width="1084" height="136" rx="18" fill="#111827"/>
+  <text x="76" y="610" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#cbd5e1">Valores observados en la shell local</text>
+  <g font-family="DejaVu Sans Mono,Consolas,monospace" font-size="16" fill="#e2e8f0">
+    <text x="76" y="642">GZ_SIM_RESOURCE_PATH=&lt;sin definir&gt;</text>
+    <text x="76" y="670">GZ_SIM_SYSTEM_PLUGIN_PATH=&lt;sin definir&gt;</text>
+  </g>
+  <text x="650" y="644" font-family="Inter,Arial,sans-serif" font-size="14" fill="#cbd5e1">Estas variables no añaden rutas en esa shell;</text>
+  <text x="650" y="668" font-family="Inter,Arial,sans-serif" font-size="14" fill="#cbd5e1">Gazebo aún consulta sus otras ubicaciones.</text>
+  <text x="650" y="692" font-family="Inter,Arial,sans-serif" font-size="13" fill="#94a3b8">El orden exacto depende del tipo de recurso.</text>
+
+  <defs>
+    <marker id="arrowBlue" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#2563eb"/></marker>
+    <marker id="arrowPurple" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#7c3aed"/></marker>
+  </defs>
+</svg>
