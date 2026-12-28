@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="760" viewBox="0 0 1320 760" role="img" aria-labelledby="title desc">
+  <title id="title">Servidor backend e interfaz frontend de Gazebo Sim</title>
+  <desc id="desc">Diagrama de dos procesos. El servidor ejecuta el bucle de simulación y los sistemas. SceneBroadcaster envía estado y escena a la GUI mediante Gazebo Transport y Gazebo Messages. La GUI manda órdenes a UserCommands y recibe respuestas.</desc>
+  <defs>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#087e8b"/>
+    </marker>
+    <marker id="arrow-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#c5651a"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#465b72"/>
+    </marker>
+    <style>
+      .title { font: 700 30px sans-serif; fill: #14283f; }
+      .subtitle { font: 400 16px sans-serif; fill: #486176; }
+      .process-title { font: 700 22px sans-serif; fill: #ffffff; }
+      .process-subtitle { font: 400 14px sans-serif; fill: #dce8f1; }
+      .card-title { font: 700 17px sans-serif; fill: #17324d; }
+      .body { font: 400 15px sans-serif; fill: #29445c; }
+      .small { font: 400 13px sans-serif; fill: #486176; }
+      .flow { font: 700 14px sans-serif; fill: #29445c; }
+      .transport-title { font: 700 16px sans-serif; fill: #17324d; }
+      .transport-body { font: 400 13px sans-serif; fill: #486176; }
+    </style>
+  </defs>
+
+  <rect width="1320" height="760" rx="24" fill="#f5f8fb"/>
+  <text x="60" y="64" class="title">Gazebo Sim: servidor backend e interfaz frontend</text>
+  <text x="60" y="94" class="subtitle">Dos procesos con funciones distintas intercambian estado y órdenes mediante Gazebo Transport.</text>
+
+  <rect x="55" y="135" width="450" height="555" rx="18" fill="#e6f0f5" stroke="#9ab4c5" stroke-width="2"/>
+  <path d="M73 135 H487 Q505 135 505 153 V210 H55 V153 Q55 135 73 135 Z" fill="#183b56"/>
+  <text x="82" y="174" class="process-title">Servidor backend</text>
+  <text x="82" y="196" class="process-subtitle">carga el mundo y ejecuta la simulación</text>
+
+  <rect x="88" y="244" width="384" height="118" rx="14" fill="#ffffff" stroke="#bdd0dc" stroke-width="2"/>
+  <text x="112" y="278" class="card-title">Bucle de simulación</text>
+  <text x="112" y="306" class="body">Los sistemas procesan el mundo</text>
+  <text x="112" y="330" class="body">y actualizan entidades y componentes.</text>
+
+  <rect x="88" y="390" width="384" height="100" rx="14" fill="#ffffff" stroke="#bdd0dc" stroke-width="2"/>
+  <text x="112" y="425" class="card-title">Entity Component Manager</text>
+  <text x="112" y="454" class="body">Mantiene entidades y sus componentes.</text>
+
+  <rect x="88" y="520" width="384" height="130" rx="14" fill="#d5e9ef" stroke="#82b8c2" stroke-width="2"/>
+  <text x="112" y="555" class="card-title">Sistemas del servidor</text>
+  <text x="112" y="584" class="body">SceneBroadcaster: publica estado y escena.</text>
+  <text x="112" y="610" class="body">UserCommands: atiende órdenes de la GUI.</text>
+  <text x="112" y="634" class="small">Ambos operan dentro del backend.</text>
+
+  <rect x="815" y="135" width="450" height="555" rx="18" fill="#edf0f8" stroke="#aab7cf" stroke-width="2"/>
+  <path d="M833 135 H1247 Q1265 135 1265 153 V210 H815 V153 Q815 135 833 135 Z" fill="#34486a"/>
+  <text x="842" y="174" class="process-title">Cliente frontend · GUI</text>
+  <text x="842" y="196" class="process-subtitle">muestra la escena y recoge interacción</text>
+
+  <rect x="848" y="244" width="384" height="118" rx="14" fill="#ffffff" stroke="#c2cadd" stroke-width="2"/>
+  <text x="872" y="278" class="card-title">Plugins de la GUI</text>
+  <text x="872" y="306" class="body">Paneles, herramientas y controles</text>
+  <text x="872" y="330" class="body">que permiten inspeccionar el mundo.</text>
+
+  <rect x="848" y="390" width="384" height="100" rx="14" fill="#ffffff" stroke="#c2cadd" stroke-width="2"/>
+  <text x="872" y="425" class="card-title">Escena 3D</text>
+  <text x="872" y="454" class="body">Representa el estado recibido del servidor.</text>
+
+  <rect x="848" y="520" width="384" height="130" rx="14" fill="#e0e6f2" stroke="#aab7cf" stroke-width="2"/>
+  <text x="872" y="555" class="card-title">Interacción del usuario</text>
+  <text x="872" y="584" class="body">Por ejemplo: pedir insertar o mover</text>
+  <text x="872" y="610" class="body">una entidad desde una herramienta.</text>
+
+  <path d="M505 274 H812" fill="none" stroke="#087e8b" stroke-width="4" marker-end="url(#arrow-teal)"/>
+  <rect x="547" y="232" width="224" height="30" rx="15" fill="#f5f8fb"/>
+  <text x="659" y="253" text-anchor="middle" class="flow" fill="#087e8b">SceneBroadcaster · escena/estado</text>
+
+  <path d="M815 422 H508" fill="none" stroke="#c5651a" stroke-width="4" marker-end="url(#arrow-orange)"/>
+  <rect x="556" y="380" width="205" height="30" rx="15" fill="#f5f8fb"/>
+  <text x="659" y="401" text-anchor="middle" class="flow" fill="#a95012">órdenes de la GUI</text>
+
+  <path d="M505 465 H812" fill="none" stroke="#465b72" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#arrow-slate)"/>
+  <rect x="564" y="470" width="190" height="28" rx="14" fill="#f5f8fb"/>
+  <text x="659" y="490" text-anchor="middle" class="small">respuesta del servidor</text>
+
+  <rect x="565" y="311" width="190" height="54" rx="16" fill="#fff7e8" stroke="#dfb56a" stroke-width="2"/>
+  <text x="660" y="335" text-anchor="middle" class="transport-title">Gazebo Transport</text>
+  <text x="660" y="354" text-anchor="middle" class="transport-body">con Gazebo Messages</text>
+
+  <text x="660" y="724" text-anchor="middle" class="small">La GUI representa la escena y solicita cambios; el servidor conserva y actualiza el mundo.</text>
+</svg>
