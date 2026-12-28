@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="590" viewBox="0 0 1120 590" role="img" aria-labelledby="title desc">
+  <title id="title">Comprobación de componentes y versiones</title>
+  <desc id="desc">Transcripción maquetada de una salida real: Gazebo Sim 8.15.0, ROS 2 Jazzy y ros_gz_sim no visible en la instalación base cargada.</desc>
+  <rect width="1120" height="590" rx="24" fill="#eef3f8"/>
+  <text x="52" y="64" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="700" fill="#16263a">Comprobación de componentes y versiones</text>
+  <text x="54" y="96" font-family="Inter,Arial,sans-serif" font-size="16" fill="#40536a">Transcripción maquetada de una salida real; no es una captura de pantalla.</text>
+  <rect x="52" y="126" width="1016" height="330" rx="18" fill="#111827"/>
+  <path d="M52 144a18 18 0 0 1 18-18h980a18 18 0 0 1 18 18v38H52z" fill="#263449"/>
+  <circle cx="82" cy="150" r="7" fill="#ff6b6b"/><circle cx="106" cy="150" r="7" fill="#f4c95d"/><circle cx="130" cy="150" r="7" fill="#68d391"/>
+  <text x="560" y="156" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="14" fill="#c7d2df">Terminal · salida seleccionada</text>
+  <g font-family="DejaVu Sans Mono,Consolas,monospace" font-size="19">
+    <text x="84" y="222" fill="#81e6d9">$ gz sim --versions</text>
+    <text x="84" y="254" fill="#f8fafc">8.15.0</text>
+    <text x="84" y="302" fill="#81e6d9">$ printf 'ROS_DISTRO=%s\n' "$ROS_DISTRO"</text>
+    <text x="84" y="334" fill="#f8fafc">ROS_DISTRO=jazzy</text>
+    <text x="84" y="382" fill="#81e6d9">$ ros2 pkg prefix ros_gz_sim</text>
+    <text x="84" y="414" fill="#fca5a5">Package not found</text>
+  </g>
+  <rect x="52" y="478" width="1016" height="76" rx="14" fill="#fff" stroke="#cbd5e1"/>
+  <circle cx="82" cy="516" r="14" fill="#2563eb"/><text x="82" y="522" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#fff">i</text>
+  <text x="112" y="507" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#16263a">Lectura</text>
+  <text x="112" y="532" font-family="Inter,Arial,sans-serif" font-size="15" fill="#40536a">Gazebo Sim 8.15.0 y ROS 2 Jazzy están identificados; ros_gz_sim no era visible en la instalación base cargada.</text>
+  <text x="112" y="550" font-family="Inter,Arial,sans-serif" font-size="13" fill="#64748b">Se omiten avisos de RTI Connext DDS ajenos a estas comprobaciones.</text>
+</svg>
